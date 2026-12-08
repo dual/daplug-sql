@@ -53,7 +53,7 @@ commands:
 jobs:
     lint:
         docker:
-            - image: cimg/python:3.10.14
+            - image: cimg/python:3.14.10
         steps:
             - attach_workspace:
                   at: ~/project
@@ -61,7 +61,7 @@ jobs:
             - run-lint
     typing:
         docker:
-            - image: cimg/python:3.10.14
+            - image: cimg/python:3.14.10
         steps:
             - attach_workspace:
                   at: ~/project
@@ -69,7 +69,7 @@ jobs:
             - run-type-check
     test:
         docker:
-            - image: cimg/python:3.10.14
+            - image: cimg/python:3.14.10
             - image: postgres:15
               command: -p 5432
               environment:
@@ -92,7 +92,7 @@ jobs:
             - sonarcloud/scan
     install-build:
         docker:
-            - image: cimg/python:3.10.14
+            - image: cimg/python:3.14.10
         steps:
             - checkout:
                   method: full
@@ -105,7 +105,7 @@ jobs:
                       - ./*
     install-build-publish:
         docker:
-            - image: cimg/python:3.10.14
+            - image: cimg/python:3.14.10
         steps:
             - checkout:
                   method: full
