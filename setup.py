@@ -22,10 +22,10 @@ setup(
     packages=find_packages(include=["daplug_sql", "daplug_sql.*"]),
     python_requires=">=3.10",
     install_requires=[
-        "boto3>=1.44.19,<2; python_version >= '3.10'",
-        "daplug-core>=1.0.0b9,<2; python_version >= '3.10'",
+        "boto3>=1.44.21,<2; python_version >= '3.10'",
         "psycopg2-binary>=2.9.13,<3; python_version >= '3.10'",
         "mysql-connector-python>=26.10.0,<27; python_version >= '3.10'",
+        "daplug-core>=1.0.0,<2; python_version >= '3.10'",
     ],
     keywords=[
         "daplug",
